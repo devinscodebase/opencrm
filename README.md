@@ -1,21 +1,34 @@
-# shadcn/ui monorepo template
+# OpenCRM
 
-This is a TanStack Start monorepo template with shadcn/ui.
+A free, open-source CRM that costs next to nothing to run.
 
-## Adding components
+## Background
 
-To add components to your app, run the following command at the root of your `web` app:
+A friend running a non-profit in Africa reached out for a CRM solution that would cost virtually nothing. I decided to make one and open source it so others can easily get access to CRM tools that cost virtually nothing to maintain infra-wise.
+
+## What it does
+
+Tracks leads, contacts, deals, calls, notes, and pipeline stages. Has auth. Does the job.
+
+## Stack
+
+TanStack Start, Turso, Drizzle, Better Auth, Tailwind, shadcn/ui, Bun. Runs for ~$0-5/mo.
+
+## Run it
 
 ```bash
-pnpm dlx shadcn@latest add button -c apps/web
+bun install
+bun run dev
 ```
 
-This will place the ui components in the `packages/ui/src/components` directory.
+## Documentation
 
-## Using components
+Over time we want to flesh out the documentation and setup steps so even a non-technical person can pull this repo, connect to the hosting/database/cache services, and get up and running quickly.
 
-To use the components in your app, import them from the `ui` package.
+Full walkthrough instructions will live at [opencrm.diy](https://opencrm.diy) once the site is built.
 
-```tsx
-import { Button } from "@workspace/ui/components/button";
-```
+## License
+
+Free for non-profits, NGOs, and personal use.
+
+Any for-profit entity using this repo must credit OpenCRM publicly on their website and in their codebase.
